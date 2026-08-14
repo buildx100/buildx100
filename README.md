@@ -2,6 +2,10 @@
 
 > Building 100 apps from scratch with AI vibe coding — every one of them shipped, open sourced, and filmed.
 
+### Project homepage → **[buildx100.cc](https://buildx100.cc)**
+
+Every project, its status, and links to all the demos and code — all in one place.
+
 ```
 progress  ▓░░░░░░░░░░░░░░░░░░░  3 / 100
 ```
@@ -14,7 +18,7 @@ Every episode ships three things:
 
 - **a video** — the whole build, including the dead ends and the bad calls
 - **a repo** — all the code, open source
-- **a live demo** — running at [buildx100.cc](https://buildx100.cc)
+- **a live demo** — running on [buildx100.cc](https://buildx100.cc) or GitHub Pages
 
 This repository is the index. The roadmap below tracks all 100.
 
@@ -34,12 +38,9 @@ The list is still being filled in. Each project gets its own repository under [@
 | Repo | What's in it |
 |---|---|
 | [`buildx100`](https://github.com/buildx100/buildx100) | This one — index, roadmap, progress |
-| [`site`](https://github.com/buildx100/site) | The [buildx100.cc](https://buildx100.cc) site itself |
 | [`33talk`](https://github.com/buildx100/33talk) | 01 — ELIZA vs a local tiny LLM on paper terminals |
 | [`33basic`](https://github.com/buildx100/33basic) | 02 — Altair BASIC on a Model 33 |
 | [`turtleshell`](https://github.com/buildx100/turtleshell) | 03 — Apple II Logo and Berkeley LOGO, side by side |
-
-Naming: lowercase with hyphens.
 
 Licensing is decided per repository — see each repo's own `LICENSE`.
 
